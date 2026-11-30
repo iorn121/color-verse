@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "colord": "^2.10.0",
-    "framer-motion": "^11.18.2",
+    "framer-motion": "^14.14.0",
     "i18next": "^26.4.2",
     "i18next-browser-languagedetector": "^8.2.0",
     "i18next-http-backend": "^4.1.0",
